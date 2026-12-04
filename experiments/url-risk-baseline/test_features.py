@@ -10,10 +10,15 @@ def test_https_and_subdomain_features():
     assert result["host_is_ip"] == 0.0
 
 
-def test_ip_host_and_at_symbol_are_detected():
-    result = extract_features("http://192.0.2.10@demo.invalid/login")
-    assert result["has_at_symbol"] == 1.0
+def test_ip_host_is_detected():
+    result = extract_features("http://192.0.2.10/login")
+    assert result["host_is_ip"] == 1.0
     assert result["suspicious_term_count"] >= 1.0
+
+
+def test_at_symbol_is_detected():
+    result = extract_features("http://user@demo.invalid/login")
+    assert result["has_at_symbol"] == 1.0
 
 
 def test_empty_url_is_rejected():
