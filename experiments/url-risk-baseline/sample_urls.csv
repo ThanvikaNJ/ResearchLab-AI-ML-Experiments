@@ -1,0 +1,25 @@
+url,label
+https://www.wikipedia.org,benign
+https://www.python.org,benign
+https://docs.github.com,benign
+https://www.nasa.gov,benign
+https://www.mozilla.org/en-US,benign
+https://www.openstreetmap.org,benign
+https://www.khanacademy.org,benign
+https://www.britannica.com,benign
+https://www.nationalgeographic.com,benign
+https://www.un.org/en,benign
+https://www.example.com/about,benign
+https://www.example.org/contact,benign
+http://198.51.100.23/login, suspicious
+http://203.0.113.44/verify-account, suspicious
+http://secure-account-check.example.invalid/login, suspicious
+http://account-update.example.invalid/confirm, suspicious
+http://signin-wallet.example.invalid/verify, suspicious
+http://invoice-password.example.invalid/update, suspicious
+http://example.invalid/login?session=123456789, suspicious
+http://example.invalid/secure/confirm-account, suspicious
+http://user@192.0.2.15/verify, suspicious
+http://example.invalid/%6c%6f%67%69%6e, suspicious
+http://example.invalid/account?redirect=login, suspicious
+http://wallet-check.example.invalid/signin, suspicious
