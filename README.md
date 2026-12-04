@@ -1,98 +1,53 @@
 # ResearchLab: AI & ML Experiments
 
-A reproducible machine-learning experiment for comparing classification models, evaluating their performance, and generating research-ready outputs using Python.
+A collection of reproducible machine-learning experiments, model comparisons and practical research exercises using Python.
 
-## Research question
+## Experiments
 
-How do Logistic Regression, Random Forest, and Support Vector Machine (SVM) compare on the Wisconsin Diagnostic Breast Cancer dataset when evaluated with the same stratified train/test split?
+### 1. Classification model comparison
+Compare Logistic Regression, Random Forest and SVM on scikit-learn's Wisconsin Diagnostic Breast Cancer dataset using a reproducible stratified split. See the existing `src/` pipeline and research report.
 
-## Objectives
+This public educational dataset is for learning and research practice only; it is **not a medical diagnostic tool**.
 
-- Load and inspect a well-known public dataset.
-- Build repeatable preprocessing and training pipelines.
-- Compare multiple baseline classification algorithms.
-- Evaluate models with accuracy, precision, recall, F1-score, ROC-AUC, and confusion matrices.
-- Export machine-readable metrics and visualisations.
+### 2. URL Risk Classification — ML Mini Project
+A self-contained educational experiment that extracts explainable lexical features from synthetic URLs and trains a Logistic Regression baseline. It includes a synthetic CSV dataset, a reproducible train/test split and unit tests.
 
-## Dataset
+Run from the repository root:
 
-The project uses the Wisconsin Diagnostic Breast Cancer dataset distributed with scikit-learn. It contains 569 observations and 30 numeric features. The target has two classes: malignant and benign.
-
-This is a public educational dataset. **This project is for learning and research practice only; it is not a medical diagnostic tool.**
-
-## Repository structure
-
-```text
-ResearchLab-AI-ML-Experiments/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/
-│   └── README.md
-├── docs/
-│   └── research_report.md
-├── notebooks/
-│   └── README.md
-├── results/
-│   └── .gitkeep
-└── src/
-    ├── __init__.py
-    ├── data.py
-    ├── evaluation.py
-    ├── preprocessing.py
-    └── train.py
+```bash
+python experiments/url-risk-baseline/train.py
+pytest experiments/url-risk-baseline/test_features.py -q
 ```
 
-## Setup
+The URL experiment makes no network requests and must not be treated as a production phishing detector. See [its README](experiments/url-risk-baseline/README.md) for setup, methods, limitations and ethical-use guidance.
+
+## Repository setup
 
 Python 3.10 or newer is recommended.
 
 ```bash
 git clone https://github.com/ThanvikaNJ/ResearchLab-AI-ML-Experiments.git
 cd ResearchLab-AI-ML-Experiments
-
 python -m venv .venv
 # macOS/Linux
 source .venv/bin/activate
-# Windows
-# .venv\Scripts\activate
-
+# Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 ```
 
-## Run the experiment
+## Existing model-comparison experiment
 
-From the repository root:
+Run the original experiment:
 
 ```bash
 python -m src.train
 ```
 
-The script uses a fixed random seed and stratified split so the comparison is repeatable. It creates:
+It creates model metrics, classification reports and visualisations in `results/`. Preprocessing is fitted within scikit-learn pipelines to avoid leakage from the held-out test set.
 
-- `results/model_comparison.csv` — evaluation metrics for each model.
-- `results/classification_reports.txt` — detailed precision/recall/F1 reports.
-- `results/confusion_matrices.png` — confusion-matrix visualisations.
-- `results/roc_curves.png` — ROC curves.
+## Reproducibility and limitations
 
-## Methods
-
-1. Load the dataset from scikit-learn.
-2. Split into training and test sets (80:20), preserving class proportions.
-3. Standardise features inside model pipelines to prevent test-data leakage.
-4. Train Logistic Regression, Random Forest, and SVM classifiers.
-5. Evaluate all models on the same held-out test set.
-
-## Reproducibility
-
-- Fixed random seed: `42`
-- Stratified train/test split
-- Preprocessing fitted only on training data through scikit-learn pipelines
-- Dependency versions specified in `requirements.txt`
-
-## Limitations and next steps
-
-This is a baseline experiment on one dataset and one split. A stronger study could add repeated stratified cross-validation, confidence intervals, hyperparameter tuning, feature selection, calibration, and an external validation dataset. Results should be interpreted in the context of class balance, dataset size, and possible dataset bias.
+Experiments use fixed random seeds where applicable. Small or synthetic datasets are useful for learning code structure, but do not establish real-world model performance. Review each experiment's documentation before interpreting metrics.
 
 ## Author
 
