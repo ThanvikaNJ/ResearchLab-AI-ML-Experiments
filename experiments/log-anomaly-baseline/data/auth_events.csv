@@ -1,0 +1,13 @@
+failed_attempts,login_hour,source_reputation,device_known,label
+0,10,1,1,normal
+1,11,1,1,normal
+0,9,1,1,normal
+2,14,1,1,normal
+1,8,1,1,normal
+3,22,0,0,suspicious
+5,1,0,0,suspicious
+4,2,0,1,suspicious
+6,23,0,0,suspicious
+3,0,0,0,suspicious
+2,3,0,0,suspicious
+4,21,1,0,suspicious
