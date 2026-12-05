@@ -54,3 +54,13 @@ Experiments use fixed random seeds where applicable. Small or synthetic datasets
 Thanvika N J  
 Atria Institute of Technology, Bengaluru  
 Computer Science and Design
+
+### 3. Authentication Log Anomaly Baseline
+A defensive, synthetic cybersecurity ML experiment using explainable authentication features and Logistic Regression. See [its README](experiments/log-anomaly-baseline/README.md).
+
+Run it with:
+
+```bash
+python experiments/log-anomaly-baseline/train.py
+pytest experiments/log-anomaly-baseline/test_features.py -q
+```
