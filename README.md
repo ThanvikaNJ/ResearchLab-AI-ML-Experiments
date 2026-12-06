@@ -21,6 +21,26 @@ pytest experiments/url-risk-baseline/test_features.py -q
 
 The URL experiment makes no network requests and must not be treated as a production phishing detector. See [its README](experiments/url-risk-baseline/README.md) for setup, methods, limitations and ethical-use guidance.
 
+### 3. Authentication Log Anomaly Baseline
+A defensive, synthetic cybersecurity ML experiment using explainable authentication features and Logistic Regression. See [its README](experiments/log-anomaly-baseline/README.md).
+
+Run it with:
+
+```bash
+python experiments/log-anomaly-baseline/train.py
+pytest experiments/log-anomaly-baseline/test_features.py -q
+```
+
+### 4. Alert Deduplication Baseline
+A synthetic SOC-triage experiment that uses TF-IDF alert text features and metadata to estimate whether an alert is a duplicate. It provides a small reproducible dataset, unit tests and analyst-first safety guidance. See [its README](experiments/alert-deduplication-baseline/README.md).
+
+Run it with:
+
+```bash
+python experiments/alert-deduplication-baseline/train.py
+pytest experiments/alert-deduplication-baseline/test_features.py -q
+```
+
 ## Repository setup
 
 Python 3.10 or newer is recommended.
@@ -54,13 +74,3 @@ Experiments use fixed random seeds where applicable. Small or synthetic datasets
 Thanvika N J  
 Atria Institute of Technology, Bengaluru  
 Computer Science and Design
-
-### 3. Authentication Log Anomaly Baseline
-A defensive, synthetic cybersecurity ML experiment using explainable authentication features and Logistic Regression. See [its README](experiments/log-anomaly-baseline/README.md).
-
-Run it with:
-
-```bash
-python experiments/log-anomaly-baseline/train.py
-pytest experiments/log-anomaly-baseline/test_features.py -q
-```
