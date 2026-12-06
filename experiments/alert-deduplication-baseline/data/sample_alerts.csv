@@ -1,0 +1,9 @@
+alert_id,timestamp,source_ip,username,rule_name,message,duplicate_label
+A001,2026-12-01T09:00:00Z,192.0.2.10,alice,Repeated Login Failures,"5 failed logins from same source",0
+A002,2026-12-01T09:03:00Z,192.0.2.10,alice,Repeated Login Failures,"5 failed logins from same source",1
+A003,2026-12-01T09:10:00Z,198.51.100.7,bob,Impossible Travel,"Login from unusual location",0
+A004,2026-12-01T09:11:00Z,198.51.100.7,bob,Impossible Travel,"Login from unusual location",1
+A005,2026-12-01T09:20:00Z,203.0.113.5,carol,New Admin Privilege,"User granted admin role",0
+A006,2026-12-01T09:35:00Z,203.0.113.9,carol,New Admin Privilege,"User granted admin role from new source",0
+A007,2026-12-01T09:45:00Z,192.0.2.10,alice,Repeated Login Failures,"6 failed logins from same source",0
+A008,2026-12-01T09:48:00Z,192.0.2.10,alice,Repeated Login Failures,"6 failed logins from same source",1
