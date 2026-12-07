@@ -41,6 +41,16 @@ python experiments/alert-deduplication-baseline/train.py
 pytest experiments/alert-deduplication-baseline/test_features.py -q
 ```
 
+### 5. Network Flow Risk Scoring Baseline
+A defensive tabular-ML experiment using synthetic network-flow metadata to estimate whether a record should be reviewed. It uses explainable features, Logistic Regression, unit tests and no network access. See [its README](experiments/network-flow-risk-baseline/README.md).
+
+Run it with:
+
+```bash
+python experiments/network-flow-risk-baseline/train.py
+pytest experiments/network-flow-risk-baseline/test_features.py -q
+```
+
 ## Repository setup
 
 Python 3.10 or newer is recommended.
