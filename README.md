@@ -44,6 +44,16 @@ pytest experiments/alert-deduplication-baseline/test_features.py -q
 ### 5. Network Flow Risk Scoring Baseline
 A defensive tabular-ML experiment using synthetic network-flow metadata to estimate whether a record should be reviewed. It uses explainable features, Logistic Regression, unit tests and no network access. See [its README](experiments/network-flow-risk-baseline/README.md).
 
+### 6. Session Risk Baseline
+A synthetic session-level triage experiment using explainable login context such as failed attempts, new-device status and unusual-hour signals. It uses a Logistic Regression pipeline, sample data and unit tests. See [its README](experiments/session-risk-baseline/README.md).
+
+Run it with:
+
+```bash
+python experiments/session-risk-baseline/train.py
+pytest experiments/session-risk-baseline/test_features.py -q
+```
+
 Run it with:
 
 ```bash
