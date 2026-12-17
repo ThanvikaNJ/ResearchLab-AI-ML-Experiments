@@ -1,0 +1,6 @@
+session_id,source_ip,failed_attempts_10m,distinct_accounts,success_after_failures,new_country
+S-001,192.0.2.10,12,4,true,true
+S-002,198.51.100.21,2,1,false,false
+S-003,203.0.113.7,6,2,false,true
+S-004,192.0.2.44,4,1,false,false
+S-005,198.51.100.90,9,5,true,false
