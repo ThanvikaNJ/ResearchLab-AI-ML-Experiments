@@ -1,0 +1,7 @@
+{
+  "authentication_required": false,
+  "cors": {"allow_origin": "*", "allow_credentials": true},
+  "debug_mode": true,
+  "session_cookie": {"secure": false, "httponly": false, "samesite": "None"},
+  "rate_limit_configured": false
+}
