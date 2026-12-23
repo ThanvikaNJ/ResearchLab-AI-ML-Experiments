@@ -1,0 +1,21 @@
+finding_id,description,severity
+V-001,Unauthenticated remote code execution on an internet-facing application,Critical
+V-002,SQL injection exposes customer records and allows database modification,Critical
+V-003,Hardcoded administrator credentials grant full application access,Critical
+V-004,Authentication bypass permits access to restricted administrative functions,Critical
+V-005,Public cloud storage exposes sensitive customer documents,Critical
+V-006,Stored cross site scripting executes script in administrator browser,High
+V-007,Server side request forgery can reach internal metadata service,High
+V-008,Directory traversal allows reading application configuration files,High
+V-009,Weak password reset token enables account takeover,High
+V-010,Missing rate limiting allows automated login attempts,High
+V-011,Insecure direct object reference exposes another user's invoice,High
+V-012,Outdated component has a known remotely exploitable vulnerability,High
+V-013,Verbose error message reveals internal framework and file paths,Medium
+V-014,Missing security headers increases browser-side attack surface,Medium
+V-015,Session cookie is missing the secure attribute,Medium
+V-016,Password policy permits short passwords without additional controls,Medium
+V-017,Application exposes server version in response headers,Low
+V-018,Unused HTTP method is enabled without sensitive functionality,Low
+V-019,Minor banner information disclosure with no sensitive data,Low
+V-020,Non-sensitive page contains unnecessary debug comment,Low
