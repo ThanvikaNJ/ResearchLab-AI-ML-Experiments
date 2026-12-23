@@ -94,3 +94,17 @@ Experiments use fixed random seeds where applicable. Small or synthetic datasets
 Thanvika N J  
 Atria Institute of Technology, Bengaluru  
 Computer Science and Design
+
+
+### 7. AI-Assisted VAPT Finding Prioritizer
+A supervised NLP experiment that uses TF-IDF and Logistic Regression to suggest Critical/High/Medium/Low review queues for authorised VAPT finding descriptions. Includes synthetic training data, CLI input/output, tests and human-review safeguards. See [the project README](experiments/vapt-finding-prioritizer/README.md).
+
+Run from the repository root:
+
+```bash
+python -m pip install -r experiments/vapt-finding-prioritizer/requirements.txt
+python experiments/vapt-finding-prioritizer/triage.py
+python -m unittest discover -s experiments/vapt-finding-prioritizer -p 'test_*.py' -v
+```
+
+The model is a small learning baseline, not a production severity engine or a substitute for CVSS and analyst validation.
