@@ -108,3 +108,14 @@ python -m unittest discover -s experiments/vapt-finding-prioritizer -p 'test_*.p
 ```
 
 The model is a small learning baseline, not a production severity engine or a substitute for CVSS and analyst validation.
+
+
+### 8. Offline Dependency Risk Triage (VAPT)
+A local-only tool that ranks sanitised dependency findings using severity, KEV status, internet exposure and fix availability. Includes synthetic JSON input, explainable scoring, unit tests and analyst retest guidance. See [project README](experiments/dependency-risk-triage/README.md).
+
+Run it with:
+
+```bash
+python experiments/dependency-risk-triage/triage.py
+python -m unittest discover -s experiments/dependency-risk-triage -p 'test_*.py' -v
+```
