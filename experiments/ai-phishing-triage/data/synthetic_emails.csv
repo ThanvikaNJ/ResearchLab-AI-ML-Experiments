@@ -1,0 +1,7 @@
+text,label
+"Urgent verify your account password at http://example.test",phishing
+"Your mailbox will be suspended immediately; sign in now",phishing
+"Attached invoice requires payment by gift card",phishing
+"Team meeting moved to 10 AM tomorrow",benign
+"Here are the minutes from yesterday's project review",benign
+"Please review the agenda before Friday's meeting",benign
