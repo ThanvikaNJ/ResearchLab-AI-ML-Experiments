@@ -1,0 +1,16 @@
+{
+  "openapi": "3.0.3",
+  "info": {"title": "Training Inventory API", "version": "1.0.0"},
+  "servers": [{"url": "http://localhost:8080"}],
+  "components": {"securitySchemes": {
+    "legacyKey": {"type": "apiKey", "in": "query", "name": "api_key"},
+    "bearerAuth": {"type": "http", "scheme": "bearer"}
+  }},
+  "paths": {
+    "/items": {
+      "get": {"summary": "List training items"},
+      "post": {"summary": "Create training item", "security": [{"bearerAuth": []}]}
+    },
+    "/health": {"get": {"summary": "Intentionally public health check", "security": []}}
+  }
+}
