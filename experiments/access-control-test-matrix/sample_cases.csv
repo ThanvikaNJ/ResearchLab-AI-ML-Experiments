@@ -1,0 +1,6 @@
+principal,resource,action,expected,actual
+alice,user:alice,read,allow,allow
+alice,user:bob,read,deny,allow
+viewer,admin:settings,update,deny,deny
+admin,admin:settings,update,allow,allow
+alice,user:bob,delete,deny,deny
