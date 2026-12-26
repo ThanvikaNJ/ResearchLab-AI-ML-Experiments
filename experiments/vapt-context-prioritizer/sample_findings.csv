@@ -1,0 +1,6 @@
+id,title,severity,internet_exposed,known_exploited,asset_criticality
+V-001,Outdated public web component,High,true,true,critical
+V-002,Missing security header,Low,true,false,medium
+V-003,Weak internal service configuration,Medium,false,false,high
+V-004,Unauthenticated admin endpoint in lab,Critical,true,false,critical
+V-005,Verbose error message,Informational,false,false,low
