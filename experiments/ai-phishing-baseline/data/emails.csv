@@ -1,0 +1,13 @@
+text,label
+"Urgent: verify your account password immediately using this link",phishing
+"Your mailbox storage is full, sign in to avoid suspension",phishing
+"Payroll update requires you to confirm bank details today",phishing
+"Unusual sign in detected, review the attached account link",phishing
+"Claim your reward now, limited time offer, enter credentials",phishing
+"Please reset your password using the company identity portal",legitimate
+"Team meeting moved to 3 PM, agenda is in the shared calendar",legitimate
+"Your monthly payslip is available in the employee portal",legitimate
+"Project review notes are ready in the approved workspace",legitimate
+"Reminder: submit your timesheet by Friday afternoon",legitimate
+"IT will never ask for your password by email",legitimate
+"Please review the quarterly report before our meeting",legitimate
