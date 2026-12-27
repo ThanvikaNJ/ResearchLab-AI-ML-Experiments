@@ -1,0 +1,16 @@
+[
+  {
+    "subject": "api.lab.example",
+    "not_after": "2027-01-15",
+    "chain_valid": true,
+    "hostname_match": true,
+    "signature_algorithm": "sha256"
+  },
+  {
+    "subject": "legacy.lab.example",
+    "not_after": "2026-11-30",
+    "chain_valid": false,
+    "hostname_match": false,
+    "signature_algorithm": "sha1"
+  }
+]
