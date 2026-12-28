@@ -1,0 +1,21 @@
+{
+  "openapi": "3.0.3",
+  "servers": [{"url": "http://localhost:8000"}],
+  "paths": {
+    "/profile": {
+      "get": {
+        "summary": "Read profile",
+        "responses": {"200": {"description": "OK"}}
+      },
+      "post": {
+        "summary": "Update profile",
+        "description": "Requests are rate limited.",
+        "requestBody": {
+          "content": {"application/json": {"schema": {"type": "object"}}}
+        },
+        "security": [{"BearerAuth": []}],
+        "responses": {"200": {"description": "Updated"}}
+      }
+    }
+  }
+}
