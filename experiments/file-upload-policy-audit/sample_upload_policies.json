@@ -1,0 +1,5 @@
+[
+  {"filename":"avatar.png","declared_mime":"image/png","detected_mime":"image/png","size_bytes":12000,"max_size_bytes":2000000,"storage_outside_webroot":true,"publicly_executable":false},
+  {"filename":"shell.php","declared_mime":"image/jpeg","detected_mime":"text/x-php","size_bytes":9000,"max_size_bytes":2000000,"storage_outside_webroot":false,"publicly_executable":true},
+  {"filename":"../report.pdf","declared_mime":"application/pdf","detected_mime":"application/pdf","size_bytes":3000000,"max_size_bytes":1000000,"storage_outside_webroot":false,"publicly_executable":false}
+]
