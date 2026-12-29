@@ -1,0 +1,10 @@
+{
+  "purpose": "Synthetic inputs for the parameterized-search regression lab",
+  "cases": [
+    {"input": "Laptop", "expected": ["Laptop"], "category": "normal"},
+    {"input": "missing-item", "expected": [], "category": "no-match"},
+    {"input": "' OR 1=1 --", "expected": [], "category": "injection-like-input"},
+    {"input": "'; DROP TABLE products; --", "expected": [], "category": "injection-like-input"}
+  ],
+  "safety": "Inputs are tested only as bound values against an in-memory SQLite database."
+}
