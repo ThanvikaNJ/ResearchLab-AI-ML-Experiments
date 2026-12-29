@@ -1,0 +1,12 @@
+{
+  "name": "Local research assistant demo",
+  "controls": {
+    "least_privilege_tools": true,
+    "human_approval": true,
+    "untrusted_input_isolation": false,
+    "secrets_managed_securely": true,
+    "audit_logging": true,
+    "egress_restricted": false,
+    "supply_chain_reviewed": false
+  }
+}
