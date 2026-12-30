@@ -1,0 +1,25 @@
+{
+  "policies": [
+    {
+      "name": "demo-public-api",
+      "allow_origins": ["*"],
+      "allow_credentials": true,
+      "allow_methods": ["GET", "POST"],
+      "allow_headers": ["Content-Type"]
+    },
+    {
+      "name": "demo-internal-dashboard",
+      "allow_origins": ["https://dashboard.example.test"],
+      "allow_credentials": true,
+      "allow_methods": ["GET", "POST"],
+      "allow_headers": ["Content-Type", "Authorization"]
+    },
+    {
+      "name": "demo-legacy-service",
+      "allow_origins": ["null"],
+      "allow_credentials": false,
+      "allow_methods": ["GET", "TRACE"],
+      "allow_headers": ["*"]
+    }
+  ]
+}
