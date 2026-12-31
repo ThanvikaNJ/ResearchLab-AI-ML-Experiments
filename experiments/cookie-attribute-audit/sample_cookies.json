@@ -1,0 +1,8 @@
+{
+  "set_cookie_headers": [
+    "sid=demo123; Path=/; Secure; HttpOnly; SameSite=Lax",
+    "legacy_session=sample; Path=/",
+    "widget=sample; SameSite=None; HttpOnly",
+    "__Host-auth=demo; Path=/; Secure; HttpOnly; SameSite=Strict"
+  ]
+}
