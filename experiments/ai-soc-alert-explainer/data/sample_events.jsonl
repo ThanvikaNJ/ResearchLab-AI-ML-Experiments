@@ -1,0 +1,4 @@
+{"event_id":"AUTH-001","failed_logins":5,"privileged_account":false,"endpoint_protection":"enabled","unusual_outbound":false}
+{"event_id":"EDR-002","failed_logins":0,"privileged_account":true,"endpoint_protection":"disabled","unusual_outbound":true}
+{"event_id":"NET-003","failed_logins":0,"privileged_account":false,"endpoint_protection":"enabled","unusual_outbound":true}
+{"event_id":"AUTH-004","failed_logins":1,"privileged_account":false,"endpoint_protection":"enabled","unusual_outbound":false}
