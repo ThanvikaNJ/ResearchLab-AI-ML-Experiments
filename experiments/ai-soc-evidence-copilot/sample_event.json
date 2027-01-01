@@ -1,0 +1,11 @@
+{
+  "event_id": "LAB-SOC-001",
+  "timestamp": "2027-01-01T08:42:00Z",
+  "host": "LAB-WIN-07",
+  "user": "training.user",
+  "event_type": "authentication",
+  "result": "success",
+  "source_ip": "192.0.2.45",
+  "context": "Synthetic training event: successful login after several failed attempts from the same documentation-only TEST-NET address.",
+  "environment": "isolated lab"
+}
