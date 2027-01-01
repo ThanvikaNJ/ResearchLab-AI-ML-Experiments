@@ -95,7 +95,6 @@ Thanvika N J
 Atria Institute of Technology, Bengaluru  
 Computer Science and Design
 
-
 ### 7. AI-Assisted VAPT Finding Prioritizer
 A supervised NLP experiment that uses TF-IDF and Logistic Regression to suggest Critical/High/Medium/Low review queues for authorised VAPT finding descriptions. Includes synthetic training data, CLI input/output, tests and human-review safeguards. See [the project README](experiments/vapt-finding-prioritizer/README.md).
 
@@ -109,7 +108,6 @@ python -m unittest discover -s experiments/vapt-finding-prioritizer -p 'test_*.p
 
 The model is a small learning baseline, not a production severity engine or a substitute for CVSS and analyst validation.
 
-
 ### 8. Offline Dependency Risk Triage (VAPT)
 A local-only tool that ranks sanitised dependency findings using severity, KEV status, internet exposure and fix availability. Includes synthetic JSON input, explainable scoring, unit tests and analyst retest guidance. See [project README](experiments/dependency-risk-triage/README.md).
 
@@ -119,3 +117,15 @@ Run it with:
 python experiments/dependency-risk-triage/triage.py
 python -m unittest discover -s experiments/dependency-risk-triage -p 'test_*.py' -v
 ```
+
+### 9. OAuth Redirect URI Audit (Offline VAPT Lab)
+A local JSON configuration checker for wildcard callbacks, non-HTTPS production redirect URIs, embedded user information, fragments and missing callback registrations. It makes no network requests and includes synthetic fixtures and unit tests. See [project README](experiments/oauth-redirect-uri-audit/README.md).
+
+Run it with:
+
+```bash
+python experiments/oauth-redirect-uri-audit/audit.py experiments/oauth-redirect-uri-audit/samples/clients.json
+python -m unittest discover -s experiments/oauth-redirect-uri-audit -p 'test_*.py' -v
+```
+
+This static review does not prove OAuth protocol security; validate state, PKCE and exact-match behavior separately in an authorised test tenant.
