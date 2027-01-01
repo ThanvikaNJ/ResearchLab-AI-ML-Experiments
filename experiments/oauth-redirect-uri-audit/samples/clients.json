@@ -1,0 +1,19 @@
+{
+  "clients": [
+    {
+      "name": "demo-production",
+      "environment": "production",
+      "redirect_uris": [
+        "https://portal.example.test/auth/callback",
+        "http://portal.example.test/auth/callback",
+        "https://*.example.test/auth/callback",
+        "https://user:pass@portal.example.test/callback#token"
+      ]
+    },
+    {
+      "name": "demo-local",
+      "environment": "development",
+      "redirect_uris": ["http://127.0.0.1:8000/callback"]
+    }
+  ]
+}
