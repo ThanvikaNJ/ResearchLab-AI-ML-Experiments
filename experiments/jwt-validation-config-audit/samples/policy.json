@@ -1,0 +1,9 @@
+{
+  "signature_verification": false,
+  "reject_none_algorithm": false,
+  "issuer_validation": true,
+  "audience_validation": false,
+  "expiration_validation": true,
+  "allowed_algorithms": [],
+  "clock_skew_seconds": 300
+}
