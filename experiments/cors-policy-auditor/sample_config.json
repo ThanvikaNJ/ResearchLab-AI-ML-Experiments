@@ -1,0 +1,6 @@
+{
+  "allowed_origins": ["*"],
+  "allow_credentials": true,
+  "allow_methods": ["GET", "POST"],
+  "allow_headers": ["*"]
+}
